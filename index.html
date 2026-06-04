@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Project Management Tool</h1>
+
+    <div class="project-form">
+        <input type="text" id="projectInput" placeholder="Project Name">
+        <button onclick="addProject()">Create Project</button>
+    </div>
+
+    <h2 id="currentProject">No Project Selected</h2>
+
+    <div id="projectsList"></div>
+
+    <div class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task"
+        >
+
+        <input
+            type="date"
+            id="dueDate"
+        >
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+    </div>
+
+    <div class="board">
+
+        <div class="column">
+            <h2>To Do</h2>
+            <div id="todo"></div>
+        </div>
+
+        <div class="column">
+            <h2>In Progress</h2>
+            <div id="progress"></div>
+        </div>
+
+        <div class="column">
+            <h2>Done</h2>
+            <div id="done"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

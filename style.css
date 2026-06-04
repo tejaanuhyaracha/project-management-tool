@@ -1,0 +1,71 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f7fc;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#333;
+}
+
+.project-form,
+.task-form{
+    text-align:center;
+    margin:20px;
+}
+
+input{
+    padding:10px;
+    width:250px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin:5px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#007bff;
+    color:white;
+    margin:5px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+#projectsList{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.board{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.column{
+    background:white;
+    width:300px;
+    min-height:500px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.column h2{
+    text-align:center;
+}
+
+.task-card{
+    background:#eef2ff;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:8px;
+}
